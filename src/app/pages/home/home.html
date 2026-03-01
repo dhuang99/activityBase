@@ -1,0 +1,23 @@
+<div class="title-text">
+  <h1>Welcome to Activity Hub!!!</h1>
+  <p>
+    Your ultimate destination for engaging activities and events! Explore, connect, and make the
+    most of your free time with us.
+  </p>
+</div>
+
+<div class="activities-container">
+  <h2 class="activities-card-label">Most Popular Activities</h2>
+  <div class="activities-grid">
+    @if (activities().length === 0) {
+      <p>API is down.</p>
+    }
+    @for (activity of activities() | slice: 0: cardCount() ; track activity.id) {
+      <app-activity-card
+        [name]="activity.title"
+        [description]="activity.description"
+        [imageUrl]="activity.imageUrl"
+      ></app-activity-card>
+    }
+  </div>
+</div>
