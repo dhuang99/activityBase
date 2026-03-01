@@ -1,0 +1,41 @@
+{
+    "activities": [
+        {
+        
+        "title": "Magazine Collage",
+        "description": "Create a magazine collage for a certain theme like grace, mercy, love, etc.",
+        "groupSize": [0, 0],
+        "duration": [45,60],
+        "imageUrl": "/assets/images/magazine-collage-art.jpg"
+        },
+        {
+        "title": "Bible Story Comic",
+        "description": "Illustrate a favorite Bible story in comic strip form.",
+        "groupSize": [0, 0],
+        "duration": [45,60],
+        "imageUrl": "/assets/images/comic-panel.jpg"
+        },
+        {
+        "title": "Bible Story Comic",
+        "description": "Illustrate a favorite Bible story in comic strip form.",
+        "groupSize": [0, 0],
+        "duration": [45,60],
+        "imageUrl": "https://example.com/images/cooking.jpg"
+        },
+        {
+        "title": "Bible Story Comic",
+        "description": "Illustrate a favorite Bible story in comic strip form.",
+        "groupSize": [0, 0],
+        "duration": [45,60],
+        "imageUrl": "https://example.com/images/cooking.jpg"
+        },
+        {
+        "title": "Postcards for Missionaries",
+        "description": "Design and send encouraging postcards to missionaries.",
+        "groupSize": [0,0],
+        "duration": [30,45],
+        "imageUrl": "https://example.com/images/art.jpg"
+        }
+    ]
+
+}
